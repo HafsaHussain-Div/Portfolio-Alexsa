@@ -1,0 +1,65 @@
+body{
+    background-image: linear-gradient(to right,rgb(15, 48, 64),rgb(70, 72, 88),rgb(165, 111, 99),rgb(217, 155, 127));
+    overflow: hidden;
+}
+.one{
+    background-color: rgba(255, 255, 255, 0.432);
+    margin-right: 50px;
+    margin-left: 50px;
+    margin-top: 70px;
+    border-radius: 20px;
+  box-shadow: 0px 9px 15px rgb(43, 41, 41);
+}
+.img{
+    height: 350px;
+    width: 350px;
+    margin-right: 290px;
+    margin-left: 650px;
+    margin-top: 50px;
+    border-radius: 250px;
+    box-shadow: 0px 9px 15px rgb(8, 13, 36);
+   
+}
+h5{
+    color: rgb(7, 22, 85);
+    margin-top: -350px;
+    margin-left: 50px;
+}
+h1{
+    font-weight: bold;
+    font-size: 55px;
+    margin-left: 50px;
+}
+p{
+    font-weight: bold;
+    margin-left: 50px;
+}
+button{
+     margin-left: 50px;
+     border-radius: 15px;
+     padding-top: 15px;
+     padding-bottom: 15px;
+     padding-left: 15px;
+     padding-right: 15px;
+     font-weight: bold;
+     border: none;
+     font-family: 'Times New Roman', Times, serif;
+     cursor: pointer;
+}
+.b1{
+    background-color: black;
+    color: white; 
+}
+.b1:hover{
+      color: black;
+    background-color: white;
+    border:2px solid black;
+}
+.b2{
+    background-color: white;
+}
+.b2:hover{
+    background-color: black;
+    color: white;
+    border: 2px solid white; 
+}
